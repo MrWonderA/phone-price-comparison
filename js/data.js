@@ -15,6 +15,7 @@ var phonesData = [
     marketPrice: 8999,
     sales: 158000,
     score: 95,
+    jdSkuId: 10000000001,
     rank: 1,
     image: "https://placeholder.pics/svg/300x400/165DFF/FFFFFF/Huawei%20Pura%2080",
     specs: {
@@ -47,6 +48,7 @@ var phonesData = [
     marketPrice: 6499,
     sales: 235000,
     score: 91,
+    jdSkuId: 10000000002,
     rank: 4,
     image: "https://placeholder.pics/svg/300x400/165DFF/FFFFFF/Huawei%20Pura%2080%20Pro",
     specs: {
@@ -79,6 +81,7 @@ var phonesData = [
     marketPrice: 8499,
     sales: 189000,
     score: 93,
+    jdSkuId: 10000000003,
     rank: 2,
     image: "https://placeholder.pics/svg/300x400/165DFF/FFFFFF/Mate%2070%20Pro%2B",
     specs: {
@@ -111,6 +114,7 @@ var phonesData = [
     marketPrice: 5999,
     sales: 312000,
     score: 89,
+    jdSkuId: 10000000004,
     rank: 8,
     image: "https://placeholder.pics/svg/300x400/165DFF/FFFFFF/Mate%2070%20Pro",
     specs: {
@@ -145,6 +149,7 @@ var phonesData = [
     marketPrice: 9999,
     sales: 520000,
     score: 94,
+    jdSkuId: 10000000005,
     rank: 3,
     image: "https://placeholder.pics/svg/300x400/000000/FFFFFF/iPhone%2017%20Pro%20Max",
     specs: {
@@ -177,6 +182,7 @@ var phonesData = [
     marketPrice: 8499,
     sales: 680000,
     score: 91,
+    jdSkuId: 10000000006,
     rank: 5,
     image: "https://placeholder.pics/svg/300x400/000000/FFFFFF/iPhone%2017%20Pro",
     specs: {
@@ -209,6 +215,7 @@ var phonesData = [
     marketPrice: 5999,
     sales: 890000,
     score: 88,
+    jdSkuId: 10000000007,
     rank: 11,
     image: "https://placeholder.pics/svg/300x400/000000/FFFFFF/iPhone%2017",
     specs: {
@@ -241,6 +248,7 @@ var phonesData = [
     marketPrice: 7999,
     sales: 350000,
     score: 86,
+    jdSkuId: 10000000008,
     rank: 15,
     image: "https://placeholder.pics/svg/300x400/000000/FFFFFF/iPhone%2016%20Pro%20Max",
     specs: {
@@ -275,6 +283,7 @@ var phonesData = [
     marketPrice: 6999,
     sales: 198000,
     score: 93,
+    jdSkuId: 10000000009,
     rank: 6,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Xiaomi%2016%20Ultra",
     specs: {
@@ -307,6 +316,7 @@ var phonesData = [
     marketPrice: 4999,
     sales: 356000,
     score: 90,
+    jdSkuId: 10000000010,
     rank: 10,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Xiaomi%2016%20Pro",
     specs: {
@@ -339,6 +349,7 @@ var phonesData = [
     marketPrice: 3999,
     sales: 520000,
     score: 87,
+    jdSkuId: 10000000011,
     rank: 14,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Xiaomi%2016",
     specs: {
@@ -371,6 +382,7 @@ var phonesData = [
     marketPrice: 5999,
     sales: 168000,
     score: 88,
+    jdSkuId: 10000000012,
     rank: 12,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Xiaomi%2015%20Ultra",
     specs: {
@@ -405,6 +417,7 @@ var phonesData = [
     marketPrice: 6999,
     sales: 126000,
     score: 91,
+    jdSkuId: 10000000013,
     rank: 7,
     image: "https://placeholder.pics/svg/300x400/008000/FFFFFF/Find%20X8%20Ultra",
     specs: {
@@ -437,6 +450,7 @@ var phonesData = [
     marketPrice: 5299,
     sales: 215000,
     score: 88,
+    jdSkuId: 10000000014,
     rank: 13,
     image: "https://placeholder.pics/svg/300x400/008000/FFFFFF/Find%20X8%20Pro",
     specs: {
@@ -471,6 +485,7 @@ var phonesData = [
     marketPrice: 7299,
     sales: 145000,
     score: 92,
+    jdSkuId: 10000000015,
     rank: 9,
     image: "https://placeholder.pics/svg/300x400/4A00FF/FFFFFF/vivo%20X200%20Ultra",
     specs: {
@@ -503,6 +518,7 @@ var phonesData = [
     marketPrice: 4999,
     sales: 268000,
     score: 87,
+    jdSkuId: 10000000016,
     rank: 16,
     image: "https://placeholder.pics/svg/300x400/4A00FF/FFFFFF/vivo%20X200%20Pro",
     specs: {
@@ -537,6 +553,7 @@ var phonesData = [
     marketPrice: 5699,
     sales: 178000,
     score: 88,
+    jdSkuId: 10000000017,
     rank: 17,
     image: "https://placeholder.pics/svg/300x400/FF0000/FFFFFF/Honor%20Magic7%20Pro",
     specs: {
@@ -569,6 +586,7 @@ var phonesData = [
     marketPrice: 4499,
     sales: 245000,
     score: 85,
+    jdSkuId: 10000000018,
     rank: 20,
     image: "https://placeholder.pics/svg/300x400/FF0000/FFFFFF/Honor%20Magic7",
     specs: {
@@ -603,6 +621,7 @@ var phonesData = [
     marketPrice: 4299,
     sales: 195000,
     score: 88,
+    jdSkuId: 10000000019,
     rank: 18,
     image: "https://placeholder.pics/svg/300x400/FF4444/FFFFFF/OnePlus%2014",
     specs: {
@@ -635,6 +654,7 @@ var phonesData = [
     marketPrice: 2999,
     sales: 385000,
     score: 85,
+    jdSkuId: 10000000020,
     rank: 21,
     image: "https://placeholder.pics/svg/300x400/FF4444/FFFFFF/Ace%206%20Pro",
     specs: {
@@ -669,6 +689,7 @@ var phonesData = [
     marketPrice: 3599,
     sales: 225000,
     score: 86,
+    jdSkuId: 10000000021,
     rank: 19,
     image: "https://placeholder.pics/svg/300x400/FFA500/FFFFFF/GT8%20Pro",
     specs: {
@@ -703,6 +724,7 @@ var phonesData = [
     marketPrice: 3299,
     sales: 520000,
     score: 90,
+    jdSkuId: 10000000022,
     rank: 22,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Redmi%20K80%20Pro",
     specs: {
@@ -735,6 +757,7 @@ var phonesData = [
     marketPrice: 2499,
     sales: 680000,
     score: 88,
+    jdSkuId: 10000000023,
     rank: 23,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Redmi%20K80",
     specs: {
@@ -767,6 +790,7 @@ var phonesData = [
     marketPrice: 1999,
     sales: 890000,
     score: 86,
+    jdSkuId: 10000000024,
     rank: 24,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Note%2015%20Pro%2B",
     specs: {
@@ -801,6 +825,7 @@ var phonesData = [
     marketPrice: 4599,
     sales: 185000,
     score: 87,
+    jdSkuId: 10000000025,
     rank: 25,
     image: "https://placeholder.pics/svg/300x400/1E90FF/FFFFFF/iQOO%2015%20Pro",
     specs: {
@@ -833,6 +858,7 @@ var phonesData = [
     marketPrice: 3499,
     sales: 298000,
     score: 85,
+    jdSkuId: 10000000026,
     rank: 26,
     image: "https://placeholder.pics/svg/300x400/1E90FF/FFFFFF/iQOO%2015",
     specs: {
@@ -867,6 +893,7 @@ var phonesData = [
     marketPrice: 4499,
     sales: 210000,
     score: 84,
+    jdSkuId: 10000000027,
     rank: 27,
     image: "https://placeholder.pics/svg/300x400/165DFF/FFFFFF/Nova%2014%20Ultra",
     specs: {
@@ -899,6 +926,7 @@ var phonesData = [
     marketPrice: 3799,
     sales: 450000,
     score: 82,
+    jdSkuId: 10000000028,
     rank: 28,
     image: "https://placeholder.pics/svg/300x400/000000/FFFFFF/iPhone%20SE%205",
     specs: {
@@ -931,6 +959,7 @@ var phonesData = [
     marketPrice: 3799,
     sales: 276000,
     score: 83,
+    jdSkuId: 10000000029,
     rank: 29,
     image: "https://placeholder.pics/svg/300x400/008000/FFFFFF/Reno14%20Pro%2B",
     specs: {
@@ -963,6 +992,7 @@ var phonesData = [
     marketPrice: 3299,
     sales: 320000,
     score: 82,
+    jdSkuId: 10000000030,
     rank: 30,
     image: "https://placeholder.pics/svg/300x400/4A00FF/FFFFFF/S20%20Pro",
     specs: {
@@ -995,6 +1025,7 @@ var phonesData = [
     marketPrice: 2599,
     sales: 380000,
     score: 80,
+    jdSkuId: 10000000031,
     rank: 31,
     image: "https://placeholder.pics/svg/300x400/FF0000/FFFFFF/Honor%20500",
     specs: {
@@ -1027,6 +1058,7 @@ var phonesData = [
     marketPrice: 2999,
     sales: 245000,
     score: 81,
+    jdSkuId: 10000000032,
     rank: 32,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Civi%205%20Pro",
     specs: {
@@ -1059,6 +1091,7 @@ var phonesData = [
     marketPrice: 4999,
     sales: 198000,
     score: 85,
+    jdSkuId: 10000000033,
     rank: 33,
     image: "https://placeholder.pics/svg/300x400/165DFF/FFFFFF/Pura%2080",
     specs: {
@@ -1091,6 +1124,7 @@ var phonesData = [
     marketPrice: 6999,
     sales: 380000,
     score: 86,
+    jdSkuId: 10000000034,
     rank: 34,
     image: "https://placeholder.pics/svg/300x400/000000/FFFFFF/iPhone%2017%20Plus",
     specs: {
@@ -1123,6 +1157,7 @@ var phonesData = [
     marketPrice: 1699,
     sales: 920000,
     score: 83,
+    jdSkuId: 10000000035,
     rank: 35,
     image: "https://placeholder.pics/svg/300x400/FF6900/FFFFFF/Note%2015%20Pro",
     specs: {
@@ -1149,7 +1184,8 @@ var phonesData = [
 
   // ==================== 新品牌：三星 ====================
   {
-    id: 36, brand: "三星", model: "Samsung Galaxy S25 Ultra", releaseDate: "2025-02", price: 9699, marketPrice: 9699, sales: 185000, score: 91, image: "",
+    id: 36, brand: "三星", model: "Samsung Galaxy S25 Ultra", releaseDate: "2025-02", price: 9699, marketPrice: 9699, sales: 185000, score: 91,
+    jdSkuId: 10000000036, image: "",
     specs: { processor: "骁龙 8 Elite", ram: "12GB", storage: "256GB", screen: "6.9英寸 AMOLED 120Hz", screenSize: "6.9", battery: "5000mAh", camera: "2亿像素主摄+5000万超广角+5000万长焦+5000万潜望", cameraMP: 200, charging: "45W" },
     tags: ["旗舰", "影像", "商务"], pros: ["S Pen手写体验优秀", "屏幕素质全球顶级", "长焦拍摄能力强"], cons: ["充电速度慢", "One UI本地化不足"],
     priceHistory: [{month:"2025-01",price:10999},{month:"2025-02",price:10699},{month:"2025-03",price:9999},{month:"2025-04",price:9699},{month:"2025-05",price:9699},{month:"2025-06",price:9699}],
@@ -1157,7 +1193,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=Samsung+Galaxy+S25+Ultra"
   },
   {
-    id: 37, brand: "三星", model: "Samsung Galaxy S25+", releaseDate: "2025-02", price: 6999, marketPrice: 6999, sales: 220000, score: 87, image: "",
+    id: 37, brand: "三星", model: "Samsung Galaxy S25+", releaseDate: "2025-02", price: 6999, marketPrice: 6999, sales: 220000, score: 87,
+    jdSkuId: 10000000037, image: "",
     specs: { processor: "骁龙 8 Elite", ram: "12GB", storage: "256GB", screen: "6.7英寸 AMOLED 120Hz", screenSize: "6.7", battery: "4900mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦", cameraMP: 50, charging: "45W" },
     tags: ["旗舰", "屏幕"], pros: ["屏幕显示效果极佳", "轻薄手感好", "One UI简洁流畅"], cons: ["充电慢", "续航一般"],
     priceHistory: [{month:"2025-01",price:7999},{month:"2025-02",price:7699},{month:"2025-03",price:7299},{month:"2025-04",price:6999},{month:"2025-05",price:6999},{month:"2025-06",price:6999}],
@@ -1165,7 +1202,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=Samsung+Galaxy+S25+Plus"
   },
   {
-    id: 38, brand: "三星", model: "Samsung Galaxy Z Fold 7", releaseDate: "2025-08", price: 14999, marketPrice: 14999, sales: 85000, score: 85, image: "",
+    id: 38, brand: "三星", model: "Samsung Galaxy Z Fold 7", releaseDate: "2025-08", price: 14999, marketPrice: 14999, sales: 85000, score: 85,
+    jdSkuId: 10000000038, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "12GB", storage: "512GB", screen: "7.6英寸折叠 AMOLED 120Hz", screenSize: "7.6", battery: "4800mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦", cameraMP: 50, charging: "25W" },
     tags: ["折叠屏", "旗舰", "商务"], pros: ["折叠大屏生产力强", "铰链工艺顶级", "IP48防水"], cons: ["价格极高", "充电慢", "折痕明显"],
     priceHistory: [{month:"2025-06",price:15999},{month:"2025-07",price:15499},{month:"2025-08",price:14999},{month:"2025-09",price:14999},{month:"2025-10",price:14999},{month:"2025-11",price:14999}],
@@ -1175,7 +1213,8 @@ var phonesData = [
 
   // ==================== 新品牌：魅族 ====================
   {
-    id: 39, brand: "魅族", model: "魅族 22 Pro", releaseDate: "2026-04", price: 4299, marketPrice: 4299, sales: 98000, score: 84, image: "",
+    id: 39, brand: "魅族", model: "魅族 22 Pro", releaseDate: "2026-04", price: 4299, marketPrice: 4299, sales: 98000, score: 84,
+    jdSkuId: 10000000039, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "12GB", storage: "256GB", screen: "6.79英寸 AMOLED 120Hz", screenSize: "6.79", battery: "5500mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦", cameraMP: 50, charging: "80W" },
     tags: ["旗舰", "Flyme"], pros: ["Flyme系统流畅无广告", "白色面板颜值高", "mBack交互好用"], cons: ["品牌小众售后少", "拍照优化一般"],
     priceHistory: [{month:"2026-02",price:4799},{month:"2026-03",price:4599},{month:"2026-04",price:4299},{month:"2026-05",price:4299},{month:"2026-06",price:4299},{month:"2026-07",price:4299}],
@@ -1183,7 +1222,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=魅族22+Pro"
   },
   {
-    id: 40, brand: "魅族", model: "魅族 22", releaseDate: "2026-04", price: 3299, marketPrice: 3299, sales: 135000, score: 82, image: "",
+    id: 40, brand: "魅族", model: "魅族 22", releaseDate: "2026-04", price: 3299, marketPrice: 3299, sales: 135000, score: 82,
+    jdSkuId: 10000000040, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "12GB", storage: "256GB", screen: "6.79英寸 AMOLED 120Hz", screenSize: "6.79", battery: "5200mAh", camera: "5000万像素主摄+5000万超广角", cameraMP: 50, charging: "67W" },
     tags: ["性价比", "Flyme"], pros: ["Flyme系统体验好", "性价比不错", "白色面板独特"], cons: ["没有长焦", "品牌影响力弱"],
     priceHistory: [{month:"2026-02",price:3699},{month:"2026-03",price:3499},{month:"2026-04",price:3299},{month:"2026-05",price:3299},{month:"2026-06",price:3299},{month:"2026-07",price:3299}],
@@ -1193,7 +1233,8 @@ var phonesData = [
 
   // ==================== 新品牌：努比亚 ====================
   {
-    id: 41, brand: "努比亚", model: "努比亚 Z70 Ultra", releaseDate: "2025-12", price: 4599, marketPrice: 4599, sales: 88000, score: 83, image: "",
+    id: 41, brand: "努比亚", model: "努比亚 Z70 Ultra", releaseDate: "2025-12", price: 4599, marketPrice: 4599, sales: 88000, score: 83,
+    jdSkuId: 10000000041, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "12GB", storage: "256GB", screen: "6.85英寸 AMOLED 120Hz", screenSize: "6.85", battery: "6000mAh", camera: "5000万像素主摄+5000万超广角+5000万潜望长焦", cameraMP: 50, charging: "120W" },
     tags: ["旗舰", "影像", "真全面屏"], pros: ["真全面屏无挖孔", "6000mAh大电池", "120W快充"], cons: ["系统优化一般", "品牌知名度低"],
     priceHistory: [{month:"2025-10",price:4999},{month:"2025-11",price:4799},{month:"2025-12",price:4599},{month:"2026-01",price:4599},{month:"2026-02",price:4599},{month:"2026-03",price:4599}],
@@ -1203,7 +1244,8 @@ var phonesData = [
 
   // ==================== 新品牌：Google ====================
   {
-    id: 42, brand: "Google", model: "Google Pixel 10 Pro", releaseDate: "2025-10", price: 7999, marketPrice: 7999, sales: 65000, score: 86, image: "",
+    id: 42, brand: "Google", model: "Google Pixel 10 Pro", releaseDate: "2025-10", price: 7999, marketPrice: 7999, sales: 65000, score: 86,
+    jdSkuId: 10000000042, image: "",
     specs: { processor: "Tensor G5", ram: "12GB", storage: "256GB", screen: "6.7英寸 OLED 120Hz", screenSize: "6.7", battery: "4800mAh", camera: "5000万像素主摄+4800万超广角+4800万长焦", cameraMP: 50, charging: "30W" },
     tags: ["旗舰", "影像", "原生Android"], pros: ["原生Android体验最佳", "Google相册AI编辑强大", "拍照算法一流"], cons: ["国内无行货", "充电慢", "Tensor芯片性能一般"],
     priceHistory: [{month:"2025-08",price:8999},{month:"2025-09",price:8499},{month:"2025-10",price:7999},{month:"2025-11",price:7999},{month:"2025-12",price:7999},{month:"2026-01",price:7999}],
@@ -1213,7 +1255,8 @@ var phonesData = [
 
   // ==================== 千元以下手机 ====================
   {
-    id: 43, brand: "红米", model: "Redmi Note 15", releaseDate: "2026-03", price: 999, marketPrice: 999, sales: 1250000, score: 80, image: "",
+    id: 43, brand: "红米", model: "Redmi Note 15", releaseDate: "2026-03", price: 999, marketPrice: 999, sales: 1250000, score: 80,
+    jdSkuId: 10000000043, image: "",
     specs: { processor: "天玑 8300", ram: "8GB", storage: "128GB", screen: "6.67英寸 AMOLED 120Hz", screenSize: "6.67", battery: "5000mAh", camera: "6400万像素主摄+800万超广角", cameraMP: 64, charging: "33W" },
     tags: ["千元机", "性价比"], pros: ["999元价格极低", "5000mAh大电池", "日常使用流畅"], cons: ["拍照一般", "充电慢"],
     priceHistory: [{month:"2026-01",price:1199},{month:"2026-02",price:1099},{month:"2026-03",price:999},{month:"2026-04",price:999},{month:"2026-05",price:999},{month:"2026-06",price:999}],
@@ -1221,7 +1264,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=Redmi+Note+15"
   },
   {
-    id: 44, brand: "真我", model: "真我 GT Neo7 SE", releaseDate: "2026-05", price: 899, marketPrice: 899, sales: 680000, score: 78, image: "",
+    id: 44, brand: "真我", model: "真我 GT Neo7 SE", releaseDate: "2026-05", price: 899, marketPrice: 899, sales: 680000, score: 78,
+    jdSkuId: 10000000044, image: "",
     specs: { processor: "天玑 8400", ram: "8GB", storage: "128GB", screen: "6.67英寸 AMOLED 120Hz", screenSize: "6.67", battery: "5200mAh", camera: "5000万像素主摄", cameraMP: 50, charging: "33W" },
     tags: ["千元机", "性价比"], pros: ["899元极具竞争力", "5200mAh大电池", "天玑8400性能够用"], cons: ["拍照凑数", "充电慢"],
     priceHistory: [{month:"2026-03",price:1099},{month:"2026-04",price:999},{month:"2026-05",price:899},{month:"2026-06",price:899},{month:"2026-07",price:899},{month:"2026-08",price:899}],
@@ -1229,7 +1273,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=真我GT+Neo7+SE"
   },
   {
-    id: 45, brand: "红米", model: "Redmi 15C", releaseDate: "2026-04", price: 699, marketPrice: 699, sales: 1560000, score: 76, image: "",
+    id: 45, brand: "红米", model: "Redmi 15C", releaseDate: "2026-04", price: 699, marketPrice: 699, sales: 1560000, score: 76,
+    jdSkuId: 10000000045, image: "",
     specs: { processor: "联发科 Helio G99", ram: "6GB", storage: "128GB", screen: "6.74英寸 LCD 90Hz", screenSize: "6.74", battery: "5000mAh", camera: "5000万像素主摄", cameraMP: 50, charging: "18W" },
     tags: ["百元机", "入门"], pros: ["699元价格最低", "5000mAh大电池", "MIUI系统好用"], cons: ["性能弱", "屏幕一般"],
     priceHistory: [{month:"2026-02",price:799},{month:"2026-03",price:749},{month:"2026-04",price:699},{month:"2026-05",price:699},{month:"2026-06",price:699},{month:"2026-07",price:699}],
@@ -1239,7 +1284,8 @@ var phonesData = [
 
   // ==================== 万元以上旗舰 ====================
   {
-    id: 46, brand: "华为", model: "Huawei Mate XT 非凡大师", releaseDate: "2025-09", price: 19999, marketPrice: 19999, sales: 65000, score: 88, image: "",
+    id: 46, brand: "华为", model: "Huawei Mate XT 非凡大师", releaseDate: "2025-09", price: 19999, marketPrice: 19999, sales: 65000, score: 88,
+    jdSkuId: 10000000046, image: "",
     specs: { processor: "麒麟 9100", ram: "16GB", storage: "512GB", screen: "10.2英寸三折叠 OLED 120Hz", screenSize: "10.2", battery: "5600mAh", camera: "5000万像素主摄+5000万超广角+5000万潜望长焦", cameraMP: 50, charging: "66W" },
     tags: ["折叠屏", "旗舰", "商务", "奢华"], pros: ["全球首款三折叠", "鸿蒙生态极致体验", "商务身份象征"], cons: ["价格极高", "折叠后较厚", "货源紧张"],
     priceHistory: [{month:"2025-07",price:23999},{month:"2025-08",price:21999},{month:"2025-09",price:19999},{month:"2025-10",price:19999},{month:"2025-11",price:19999},{month:"2025-12",price:19999}],
@@ -1247,7 +1293,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=华为Mate+XT+非凡大师"
   },
   {
-    id: 47, brand: "苹果", model: "iPhone 17 Pro Max 1TB", releaseDate: "2025-09", price: 13999, marketPrice: 13999, sales: 120000, score: 87, image: "",
+    id: 47, brand: "苹果", model: "iPhone 17 Pro Max 1TB", releaseDate: "2025-09", price: 13999, marketPrice: 13999, sales: 120000, score: 87,
+    jdSkuId: 10000000047, image: "",
     specs: { processor: "A19 Pro", ram: "8GB", storage: "1TB", screen: "6.9英寸 OLED 120Hz", screenSize: "6.9", battery: "4800mAh", camera: "4800万像素主摄+4800万超广角+4800万长焦", cameraMP: 48, charging: "45W" },
     tags: ["旗舰", "苹果", "顶配"], pros: ["1TB超大存储", "A19 Pro性能最强", "iOS生态"], cons: ["价格昂贵", "充电慢"],
     priceHistory: [{month:"2025-04",price:14999},{month:"2025-05",price:14599},{month:"2025-06",price:14299},{month:"2025-07",price:14199},{month:"2025-08",price:13999},{month:"2025-09",price:13999}],
@@ -1255,7 +1302,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=iPhone+17+Pro+Max+1TB"
   },
   {
-    id: 48, brand: "小米", model: "小米 MIX Fold 5", releaseDate: "2025-07", price: 10999, marketPrice: 10999, sales: 75000, score: 86, image: "",
+    id: 48, brand: "小米", model: "小米 MIX Fold 5", releaseDate: "2025-07", price: 10999, marketPrice: 10999, sales: 75000, score: 86,
+    jdSkuId: 10000000048, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "16GB", storage: "512GB", screen: "8.03英寸折叠 AMOLED 120Hz", screenSize: "8.03", battery: "5700mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦+5000万潜望", cameraMP: 50, charging: "120W" },
     tags: ["折叠屏", "旗舰", "商务"], pros: ["120W快充折叠屏独一份", "徕卡影像出色", "轻薄折叠手感好"], cons: ["价格高", "折痕控制一般"],
     priceHistory: [{month:"2025-05",price:11999},{month:"2025-06",price:11499},{month:"2025-07",price:10999},{month:"2025-08",price:10999},{month:"2025-09",price:10999},{month:"2025-10",price:10999}],
@@ -1263,7 +1311,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=小米MIX+Fold+5"
   },
   {
-    id: 49, brand: "OPPO", model: "OPPO Find N6", releaseDate: "2025-05", price: 9999, marketPrice: 9999, sales: 62000, score: 85, image: "",
+    id: 49, brand: "OPPO", model: "OPPO Find N6", releaseDate: "2025-05", price: 9999, marketPrice: 9999, sales: 62000, score: 85,
+    jdSkuId: 10000000049, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "16GB", storage: "512GB", screen: "7.1英寸折叠 AMOLED 120Hz", screenSize: "7.1", battery: "5200mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦", cameraMP: 50, charging: "100W" },
     tags: ["折叠屏", "旗舰"], pros: ["折叠手感最轻薄", "哈苏影像加持", "100W快充"], cons: ["价格接近万元", "续航一般"],
     priceHistory: [{month:"2025-03",price:10999},{month:"2025-04",price:10499},{month:"2025-05",price:9999},{month:"2025-06",price:9999},{month:"2025-07",price:9999},{month:"2025-08",price:9999}],
@@ -1271,7 +1320,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=OPPO+Find+N6"
   },
   {
-    id: 50, brand: "华为", model: "Huawei Pura 80 Ultra 典藏版", releaseDate: "2025-09", price: 11999, marketPrice: 11999, sales: 45000, score: 87, image: "",
+    id: 50, brand: "华为", model: "Huawei Pura 80 Ultra 典藏版", releaseDate: "2025-09", price: 11999, marketPrice: 11999, sales: 45000, score: 87,
+    jdSkuId: 10000000050, image: "",
     specs: { processor: "麒麟 9010", ram: "16GB", storage: "1TB", screen: "6.8英寸 OLED 120Hz", screenSize: "6.8", battery: "5200mAh", camera: "5000万像素1英寸主摄+4000万超广角+5000万长焦+5000万潜望", cameraMP: 50, charging: "100W" },
     tags: ["旗舰", "影像", "典藏"], pros: ["1英寸+潜望双顶级影像", "卫星通信", "典藏版做工极致"], cons: ["价格高达11999", "拍照提升有限"],
     priceHistory: [{month:"2025-04",price:12999},{month:"2025-05",price:12599},{month:"2025-06",price:12299},{month:"2025-07",price:12199},{month:"2025-08",price:11999},{month:"2025-09",price:11999}],
@@ -1279,7 +1329,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=华为Pura+80+Ultra+典藏版"
   },
   {
-    id: 51, brand: "荣耀", model: "荣耀 Magic V4", releaseDate: "2025-06", price: 8999, marketPrice: 8999, sales: 72000, score: 84, image: "",
+    id: 51, brand: "荣耀", model: "荣耀 Magic V4", releaseDate: "2025-06", price: 8999, marketPrice: 8999, sales: 72000, score: 84,
+    jdSkuId: 10000000051, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "16GB", storage: "512GB", screen: "7.9英寸折叠 OLED 120Hz", screenSize: "7.9", battery: "5500mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦", cameraMP: 50, charging: "66W" },
     tags: ["折叠屏", "旗舰", "轻薄"], pros: ["展开后最薄折叠屏", "护眼屏领先", "青海湖电池续航好"], cons: ["软件适配一般", "66W充电不够快"],
     priceHistory: [{month:"2025-04",price:9999},{month:"2025-05",price:9499},{month:"2025-06",price:8999},{month:"2025-07",price:8999},{month:"2025-08",price:8999},{month:"2025-09",price:8999}],
@@ -1287,7 +1338,8 @@ var phonesData = [
     jdUrl: "https://search.jd.com/Search?keyword=荣耀Magic+V4"
   },
   {
-    id: 52, brand: "vivo", model: "vivo X Fold 5 Pro", releaseDate: "2025-06", price: 9999, marketPrice: 9999, sales: 55000, score: 85, image: "",
+    id: 52, brand: "vivo", model: "vivo X Fold 5 Pro", releaseDate: "2025-06", price: 9999, marketPrice: 9999, sales: 55000, score: 85,
+    jdSkuId: 10000000052, image: "",
     specs: { processor: "骁龙 8 Elite 2", ram: "16GB", storage: "512GB", screen: "8.03英寸折叠 AMOLED 120Hz", screenSize: "8.03", battery: "5500mAh", camera: "5000万像素主摄+5000万超广角+5000万长焦+5000万潜望", cameraMP: 50, charging: "100W" },
     tags: ["折叠屏", "旗舰", "影像"], pros: ["蔡司全焦段影像", "折痕控制最好", "100W快充"], cons: ["价格高", "品牌溢价"],
     priceHistory: [{month:"2025-04",price:10999},{month:"2025-05",price:10499},{month:"2025-06",price:9999},{month:"2025-07",price:9999},{month:"2025-08",price:9999},{month:"2025-09",price:9999}],

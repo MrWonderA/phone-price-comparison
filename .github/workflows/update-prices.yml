@@ -1,0 +1,44 @@
+name: 更新京东价格
+
+on:
+  schedule:
+    # 每周一、四凌晨 2:00 运行（北京时间 UTC+8，即 18:00 UTC）
+    - cron: "0 18 * * 1,4"
+  workflow_dispatch: # 支持手动触发
+
+jobs:
+  update-prices:
+    name: 抓取最新价格并更新
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 运行价格抓取脚本
+        run: node scripts/fetch-prices.mjs
+
+      - name: 检查价格是否有变化
+        id: check
+        run: |
+          if git diff --quiet js/data.js; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "价格无变化"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "价格已更新"
+          fi
+
+      - name: 提交并推送更新
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "Price Bot"
+          git config user.email "bot@price-update"
+          git add js/data.js
+          git commit -m "chore: auto-update phone prices [$(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')]"
+          git push

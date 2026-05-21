@@ -41,7 +41,9 @@ var brandImages = {
 };
 
 function getJdUrl(phone) {
-  if (phone.jdUrl) return phone.jdUrl;
+  if (phone.jdSkuId) {
+    return 'https://item.jd.com/' + phone.jdSkuId + '.html';
+  }
   return 'https://search.jd.com/Search?keyword=' + encodeURIComponent(phone.model) + '&enc=utf-8';
 }
 
